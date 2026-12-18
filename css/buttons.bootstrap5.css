@@ -350,6 +350,7 @@ div.dt-button-collection.columns > :last-child {
   justify-content: flex-start;
   align-items: center;
   gap: 6px;
+  flex-direction: row;
   width: 818px;
   padding-bottom: 1px;
 }
